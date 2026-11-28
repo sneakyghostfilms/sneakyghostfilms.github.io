@@ -12,6 +12,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    slug: "petpile",
+    title: "PetPile",
+    description: "3D browser tactics game - dogs, cats, and birds fight over one squeaky toy",
+    longDescription: "A 3D real-time tactics game that runs in the browser. You command a team of dogs, cats, and birds on a tabletop arena where both sides are after the same squeaky toy — fetch it, carry it home, and hold it in your scoring zone until the point fills in. First to three wins. Dogs and cats can carry the toy; birds can't, but they can dive on the other team from above. Play against the computer across four arenas — High ground, River, Cave, and Picket maze — each with its own terrain to route around. Built on a deterministic TypeScript simulation and rendered with Babylon.js, with nothing to install.",
+    tech: ["TypeScript", "Babylon.js", "WebGL 2"],
+    image: "/files/uploads/labs/petpile-screenshot.webp",
+    link: "https://petpile.sdanzig.workers.dev",
+  },
+  {
     slug: "propsnagger",
     title: "PropSnagger",
     description: "Prop search for filmmakers - local rental catalogs searchable by keyword or by scene",
